@@ -1,4 +1,4 @@
-Script beam method 
+Scri
 
 <!DOCTYPE html>
 <html lang="en">
